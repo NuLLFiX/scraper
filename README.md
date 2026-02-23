@@ -7,7 +7,7 @@
   <a href="#license">
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
   </a>
-  <a href="https://github.com/NuLLFiX/i_scraper">
+  <a href="https://github.com/NuLLFiX/scraper">
     <img src="https://img.shields.io/badge/GitHub-Repo-blue?style=for-the-badge&logo=github" alt="GitHub">
   </a>
 </p>
@@ -32,8 +32,8 @@ This scraper uses Selenium WebDriver to crawl image providers, extract image met
 
 ```bash
 # Clone the repository
-git clone https://github.com/NuLLFiX/i_scraper.git
-cd i_scraper
+git clone https://github.com/NuLLFiX/scraper.git
+cd scraper
 
 # Install dependencies
 pip install selenium requests click
@@ -54,7 +54,7 @@ python image-scraper.py --provider pexels --crawl-limit 5
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/NuLLFiX/i_scraper.git
+git clone https://github.com/NuLLFiX/scraper.git
 cd i_scraper
 ```
 
